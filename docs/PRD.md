@@ -71,6 +71,8 @@ Rapier via @react-three/rapier (upgrade path left open, ADR-00x): bones = rigid 
 ## 14. AI tutor (M7)
 Claude API key only in a serverless proxy, CloudFlare worker: per-IP rate limit, hard daily spend cap, allowed-origin check. Answers anatomy only, grounded in the cited muscle JSON + selected muscle; "educational, not medical advice"; no conversations stored; no personal data sent
 
+Limits (estimate: 100 users per day, Claude Haiku 5.5, ~2,000 input tokens per question): 35 questions/day per browser session (signed token issued after a Turnstile check); 4,000/day per IP (campus Wi-Fi shares one IP); $2 daily spend cap (~$62/month worst case); `max_tokens: 500` with concise answers requested. Expected ~$1.58/day at 3,500 questions. Re-check token counts against real `usage` and `stop_reason` in M7.
+
 ## 15. Security & network safety
 - CI: npm audit, Dependabot, secret scanning; lockfile committed; GitHub Actions pinned by SHA; no secrets in repo
 - HTTPS only; strict Content-Security-Policy; self-host model and MediaPipe files (no third-party CDNs)
