@@ -36,3 +36,7 @@ playwright-report
 .claude/
 CLAUDE.md
 graphify-out/
+*.JOURNAL.md
+*.PROCESS.md
+docs/JOURNAL.md
+docs/PROCESS.md
