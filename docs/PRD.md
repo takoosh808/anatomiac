@@ -4,8 +4,6 @@
 Curious college students look through textbooks and 3D apps, but these are just static pictures. They can't see where the muscle originates from, where it inserts into, and the action and how the action force moves bone.
 
 ## 2. Users
-Primary: college-level anatomy/physiology students. Secondary: instructors who want a free demo tool.
-
 Primary Users: College-level students
 Secondary Users: Instructors who want to have a free demo tool
 Tertiary Users: Gym goers who want to know more about their muscles
@@ -29,7 +27,7 @@ As a student, I want to be able to move a slider and watch the muscle contract a
 
 (M6) As a student, I want to be able to rotate and grab muscles touch free with my hand through motion detecting and computer visualization
 
-(M7) As a student, I want to be able to ask an AI tutor to explain the different muscles, their functions, and how to best train each one
+(M7) As a student, I want to be able to ask an AI tutor to explain the different muscles and their functions.
 
 ## 6. Scope
 | Milestone | Content |
@@ -56,7 +54,7 @@ Testing: tests Vitest + RTL + Playwright; GitHub Issues/Projects; GitHub Actions
 
 ## 9. Risks & open questions
 - Does a free model have separable, correctly named muscles? (research)
-- Physics: rapier, as close to real as possible, ADR, typesafe style https://typesafe.ai/blog/introducing-system-one-models-and-jev
+- Physics: rapier, as close to real as possible, ADR
 - Hand tracking accuracy/latency/privacy
 - AI tutor: API key cannot live in a static site; needs a proxy; cost and accuracy guardrails
 - Medical accuracy: not for clinical use; disclaimer
