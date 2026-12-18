@@ -9,7 +9,7 @@ Secondary Users: Instructors who want to have a free demo tool
 Tertiary Users: Gym goers who want to know more about their muscles
 
 ## 3. Goals / success metrics
-- MVP (M1-M4): 5 real students try it; success: when 4 or more students can correctly explain how a bicep functions without prior knowledge
+- MVP (M1-M4): 5 real students try it; success: when 4 or more students can correctly explain how a bicep functions without prior knowledge(names that it bends elbow and turns palm face up)
 - Performance: >= 30 fps on a mid-range laptop; model < 20 MB.
 
 
